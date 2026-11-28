@@ -29,23 +29,23 @@
   {
    "rang": 2,
    "equipe": "ADOUR VOLLEY",
-   "points": 9,
-   "joues": 3,
+   "points": 10,
+   "joues": 4,
    "gagnes": 3,
-   "perdus": 0,
+   "perdus": 1,
    "forfaits": 0,
    "v30": 3,
    "v31": 0,
    "v32": 0,
-   "d23": 0,
+   "d23": 1,
    "d13": 0,
    "d03": 0,
-   "setsPour": 9,
-   "setsContre": 0,
-   "coeffSets": null,
-   "ptsPour": 225,
-   "ptsContre": 134,
-   "coeffPts": 1.679
+   "setsPour": 11,
+   "setsContre": 3,
+   "coeffSets": 3.667,
+   "ptsPour": 328,
+   "ptsContre": 236,
+   "coeffPts": 1.39
   },
   {
    "rang": 3,
@@ -112,6 +112,27 @@
   },
   {
    "rang": 6,
+   "equipe": "US DAX 1",
+   "points": 2,
+   "joues": 4,
+   "gagnes": 1,
+   "perdus": 3,
+   "forfaits": 0,
+   "v30": 0,
+   "v31": 0,
+   "v32": 1,
+   "d23": 0,
+   "d13": 2,
+   "d03": 1,
+   "setsPour": 5,
+   "setsContre": 11,
+   "coeffSets": 0.455,
+   "ptsPour": 325,
+   "ptsContre": 360,
+   "coeffPts": 0.903
+  },
+  {
+   "rang": 7,
    "equipe": "VOLLEY CLUB D'ORTHE",
    "points": 2,
    "joues": 4,
@@ -132,7 +153,7 @@
    "coeffPts": 0.749
   },
   {
-   "rang": 7,
+   "rang": 8,
    "equipe": "US DAX 2",
    "points": 1,
    "joues": 5,
@@ -151,27 +172,6 @@
    "ptsPour": 235,
    "ptsContre": 406,
    "coeffPts": 0.579
-  },
-  {
-   "rang": 8,
-   "equipe": "US DAX 1",
-   "points": 0,
-   "joues": 3,
-   "gagnes": 0,
-   "perdus": 3,
-   "forfaits": 0,
-   "v30": 0,
-   "v31": 0,
-   "v32": 0,
-   "d23": 0,
-   "d13": 2,
-   "d03": 1,
-   "setsPour": 2,
-   "setsContre": 9,
-   "coeffSets": 0.222,
-   "ptsPour": 223,
-   "ptsContre": 257,
-   "coeffPts": 0.868
   }
  ],
  "matchs": [
@@ -353,13 +353,34 @@
    "heure": "20:30",
    "domicile": "ADOUR VOLLEY",
    "exterieur": "US DAX 1",
-   "statut": "a_venir",
-   "setsDom": null,
-   "setsExt": null,
-   "sets": [],
-   "ptsDom": null,
-   "ptsExt": null,
-   "infos": "SALLE LALOUBERE"
+   "statut": "joue",
+   "setsDom": 2,
+   "setsExt": 3,
+   "sets": [
+    [
+     25,
+     16
+    ],
+    [
+     19,
+     25
+    ],
+    [
+     23,
+     25
+    ],
+    [
+     25,
+     21
+    ],
+    [
+     11,
+     15
+    ]
+   ],
+   "ptsDom": 103,
+   "ptsExt": 102,
+   "infos": "GUINET GINA"
   },
   {
    "code": "SFUA008",
@@ -1239,5 +1260,5 @@
    "infos": "GYMNASE DE BORDA"
   }
  ],
- "majLe": "2026-11-28T17:56:20.853Z"
+ "majLe": "2026-11-28T22:46:50.280Z"
 }

@@ -51,22 +51,22 @@
    "rang": 3,
    "equipe": "UNION SPORTIVE TALENCAISE",
    "points": 12,
-   "joues": 5,
+   "joues": 6,
    "gagnes": 4,
-   "perdus": 1,
+   "perdus": 2,
    "forfaits": 0,
    "v30": 3,
    "v31": 1,
    "v32": 0,
    "d23": 0,
    "d13": 0,
-   "d03": 1,
+   "d03": 2,
    "setsPour": 12,
-   "setsContre": 4,
-   "coeffSets": 3,
-   "ptsPour": 357,
-   "ptsContre": 330,
-   "coeffPts": 1.082
+   "setsContre": 7,
+   "coeffSets": 1.714,
+   "ptsPour": 408,
+   "ptsContre": 405,
+   "coeffPts": 1.007
   },
   {
    "rang": 4,
@@ -92,28 +92,49 @@
   {
    "rang": 5,
    "equipe": "ANGLET OLYMPIQUE",
-   "points": 8,
-   "joues": 5,
-   "gagnes": 3,
+   "points": 11,
+   "joues": 6,
+   "gagnes": 4,
    "perdus": 2,
    "forfaits": 0,
    "v30": 1,
-   "v31": 1,
+   "v31": 2,
    "v32": 1,
    "d23": 0,
    "d13": 1,
    "d03": 1,
-   "setsPour": 10,
-   "setsContre": 9,
-   "coeffSets": 1.111,
-   "ptsPour": 419,
-   "ptsContre": 380,
-   "coeffPts": 1.103
+   "setsPour": 13,
+   "setsContre": 10,
+   "coeffSets": 1.3,
+   "ptsPour": 516,
+   "ptsContre": 446,
+   "coeffPts": 1.157
   },
   {
    "rang": 6,
    "equipe": "ADOUR VOLLEY",
-   "points": 7,
+   "points": 10,
+   "joues": 7,
+   "gagnes": 3,
+   "perdus": 4,
+   "forfaits": 0,
+   "v30": 3,
+   "v31": 0,
+   "v32": 0,
+   "d23": 1,
+   "d13": 2,
+   "d03": 1,
+   "setsPour": 13,
+   "setsContre": 12,
+   "coeffSets": 1.083,
+   "ptsPour": 504,
+   "ptsContre": 512,
+   "coeffPts": 0.984
+  },
+  {
+   "rang": 7,
+   "equipe": "ONDRES VOLLEY-BALL",
+   "points": 6,
    "joues": 6,
    "gagnes": 2,
    "perdus": 4,
@@ -121,36 +142,15 @@
    "v30": 2,
    "v31": 0,
    "v32": 0,
-   "d23": 1,
-   "d13": 2,
-   "d03": 1,
-   "setsPour": 10,
-   "setsContre": 12,
-   "coeffSets": 0.833,
-   "ptsPour": 429,
-   "ptsContre": 461,
-   "coeffPts": 0.931
-  },
-  {
-   "rang": 7,
-   "equipe": "ONDRES VOLLEY-BALL",
-   "points": 6,
-   "joues": 5,
-   "gagnes": 2,
-   "perdus": 3,
-   "forfaits": 0,
-   "v30": 2,
-   "v31": 0,
-   "v32": 0,
    "d23": 0,
-   "d13": 1,
+   "d13": 2,
    "d03": 2,
-   "setsPour": 7,
-   "setsContre": 9,
-   "coeffSets": 0.778,
-   "ptsPour": 327,
-   "ptsContre": 350,
-   "coeffPts": 0.934
+   "setsPour": 8,
+   "setsContre": 12,
+   "coeffSets": 0.667,
+   "ptsPour": 393,
+   "ptsContre": 447,
+   "coeffPts": 0.879
   },
   {
    "rang": 8,
@@ -970,13 +970,30 @@
    "heure": "20:00",
    "domicile": "ONDRES VOLLEY-BALL",
    "exterieur": "ANGLET OLYMPIQUE",
-   "statut": "a_venir",
-   "setsDom": null,
-   "setsExt": null,
-   "sets": [],
-   "ptsDom": null,
-   "ptsExt": null,
-   "infos": "LARRENDART"
+   "statut": "joue",
+   "setsDom": 1,
+   "setsExt": 3,
+   "sets": [
+    [
+     14,
+     25
+    ],
+    [
+     25,
+     22
+    ],
+    [
+     11,
+     25
+    ],
+    [
+     16,
+     25
+    ]
+   ],
+   "ptsDom": 66,
+   "ptsExt": 97,
+   "infos": "GOUEL PATRICK/COUPE ANTHONY"
   },
   {
    "code": "RFC035",
@@ -985,13 +1002,26 @@
    "heure": "18:00",
    "domicile": "ADOUR VOLLEY",
    "exterieur": "UNION SPORTIVE TALENCAISE",
-   "statut": "a_venir",
-   "setsDom": null,
-   "setsExt": null,
-   "sets": [],
-   "ptsDom": null,
-   "ptsExt": null,
-   "infos": "LALOUBERE"
+   "statut": "joue",
+   "setsDom": 3,
+   "setsExt": 0,
+   "sets": [
+    [
+     25,
+     22
+    ],
+    [
+     25,
+     14
+    ],
+    [
+     25,
+     15
+    ]
+   ],
+   "ptsDom": 75,
+   "ptsExt": 51,
+   "infos": "GRANDAME MAXENCE/AIMASSO ANDREA"
   },
   {
    "code": "RFC037",
@@ -1654,5 +1684,5 @@
    "infos": "LALOUBERE"
   }
  ],
- "majLe": "2026-11-28T16:51:36.626Z"
+ "majLe": "2026-11-28T22:46:50.028Z"
 }
