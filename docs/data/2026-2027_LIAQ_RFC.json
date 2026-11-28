@@ -71,23 +71,23 @@
   {
    "rang": 4,
    "equipe": "LONS VOLLEY-CLUB DU MOULIN",
-   "points": 9,
-   "joues": 6,
-   "gagnes": 3,
+   "points": 12,
+   "joues": 7,
+   "gagnes": 4,
    "perdus": 3,
    "forfaits": 0,
-   "v30": 0,
+   "v30": 1,
    "v31": 2,
    "v32": 1,
    "d23": 1,
    "d13": 1,
    "d03": 1,
-   "setsPour": 12,
+   "setsPour": 15,
    "setsContre": 13,
-   "coeffSets": 0.923,
-   "ptsPour": 528,
-   "ptsContre": 518,
-   "coeffPts": 1.019
+   "coeffSets": 1.154,
+   "ptsPour": 603,
+   "ptsContre": 557,
+   "coeffPts": 1.083
   },
   {
    "rang": 5,
@@ -156,22 +156,22 @@
    "rang": 8,
    "equipe": "J.S.A. BORDEAUX",
    "points": 4,
-   "joues": 5,
+   "joues": 6,
    "gagnes": 1,
-   "perdus": 4,
+   "perdus": 5,
    "forfaits": 0,
    "v30": 1,
    "v31": 0,
    "v32": 0,
    "d23": 1,
    "d13": 0,
-   "d03": 3,
+   "d03": 4,
    "setsPour": 5,
-   "setsContre": 12,
-   "coeffSets": 0.417,
-   "ptsPour": 340,
-   "ptsContre": 388,
-   "coeffPts": 0.876
+   "setsContre": 15,
+   "coeffSets": 0.333,
+   "ptsPour": 379,
+   "ptsContre": 463,
+   "coeffPts": 0.819
   },
   {
    "rang": 9,
@@ -927,13 +927,26 @@
    "heure": "14:00",
    "domicile": "J.S.A. BORDEAUX",
    "exterieur": "LONS VOLLEY-CLUB DU MOULIN",
-   "statut": "a_venir",
-   "setsDom": null,
-   "setsExt": null,
-   "sets": [],
-   "ptsDom": null,
-   "ptsExt": null,
-   "infos": "MAITRE JEAN"
+   "statut": "joue",
+   "setsDom": 0,
+   "setsExt": 3,
+   "sets": [
+    [
+     17,
+     25
+    ],
+    [
+     8,
+     25
+    ],
+    [
+     14,
+     25
+    ]
+   ],
+   "ptsDom": 39,
+   "ptsExt": 75,
+   "infos": "BARRABÈS ARNO/GORSKI DIMITRI"
   },
   {
    "code": "RFC033",
@@ -1641,5 +1654,5 @@
    "infos": "LALOUBERE"
   }
  ],
- "majLe": "2026-11-24T14:32:30.574Z"
+ "majLe": "2026-11-28T16:51:36.626Z"
 }
