@@ -7,45 +7,45 @@
  "classement": [
   {
    "rang": 1,
+   "equipe": "MJC LES FLEURS DE PAU",
+   "points": 16,
+   "joues": 6,
+   "gagnes": 5,
+   "perdus": 1,
+   "forfaits": 0,
+   "v30": 4,
+   "v31": 1,
+   "v32": 0,
+   "d23": 1,
+   "d13": 0,
+   "d03": 0,
+   "setsPour": 17,
+   "setsContre": 4,
+   "coeffSets": 4.25,
+   "ptsPour": 489,
+   "ptsContre": 335,
+   "coeffPts": 1.46
+  },
+  {
+   "rang": 2,
    "equipe": "AV GARDE J D'ARC CAUDERAN",
    "points": 13,
-   "joues": 5,
+   "joues": 6,
    "gagnes": 5,
-   "perdus": 0,
+   "perdus": 1,
    "forfaits": 0,
    "v30": 2,
    "v31": 1,
    "v32": 2,
    "d23": 0,
-   "d13": 0,
+   "d13": 1,
    "d03": 0,
-   "setsPour": 15,
-   "setsContre": 5,
-   "coeffSets": 3,
-   "ptsPour": 455,
-   "ptsContre": 398,
-   "coeffPts": 1.143
-  },
-  {
-   "rang": 2,
-   "equipe": "MJC LES FLEURS DE PAU",
-   "points": 13,
-   "joues": 5,
-   "gagnes": 4,
-   "perdus": 1,
-   "forfaits": 0,
-   "v30": 4,
-   "v31": 0,
-   "v32": 0,
-   "d23": 1,
-   "d13": 0,
-   "d03": 0,
-   "setsPour": 14,
-   "setsContre": 3,
-   "coeffSets": 4.667,
-   "ptsPour": 392,
-   "ptsContre": 265,
-   "coeffPts": 1.479
+   "setsPour": 16,
+   "setsContre": 8,
+   "coeffSets": 2,
+   "ptsPour": 525,
+   "ptsContre": 495,
+   "coeffPts": 1.061
   },
   {
    "rang": 3,
@@ -955,13 +955,30 @@
    "heure": "14:00",
    "domicile": "AV GARDE J D'ARC CAUDERAN",
    "exterieur": "MJC LES FLEURS DE PAU",
-   "statut": "a_venir",
-   "setsDom": null,
-   "setsExt": null,
-   "sets": [],
-   "ptsDom": null,
-   "ptsExt": null,
-   "infos": "STEHELIN"
+   "statut": "joue",
+   "setsDom": 1,
+   "setsExt": 3,
+   "sets": [
+    [
+     21,
+     25
+    ],
+    [
+     12,
+     25
+    ],
+    [
+     25,
+     22
+    ],
+    [
+     12,
+     25
+    ]
+   ],
+   "ptsDom": 70,
+   "ptsExt": 97,
+   "infos": "BIGAUT LOUIS/CATHELINEAU MATHIAS"
   },
   {
    "code": "RFC034",
@@ -1684,5 +1701,5 @@
    "infos": "LALOUBERE"
   }
  ],
- "majLe": "2026-11-28T22:46:50.028Z"
+ "majLe": "2026-11-29T15:02:29.150Z"
 }
