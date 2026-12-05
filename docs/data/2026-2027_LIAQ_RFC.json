@@ -8,107 +8,107 @@
   {
    "rang": 1,
    "equipe": "MJC LES FLEURS DE PAU",
-   "points": 16,
-   "joues": 6,
-   "gagnes": 5,
+   "points": 19,
+   "joues": 7,
+   "gagnes": 6,
    "perdus": 1,
    "forfaits": 0,
-   "v30": 4,
+   "v30": 5,
    "v31": 1,
    "v32": 0,
    "d23": 1,
    "d13": 0,
    "d03": 0,
-   "setsPour": 17,
+   "setsPour": 20,
    "setsContre": 4,
-   "coeffSets": 4.25,
-   "ptsPour": 489,
-   "ptsContre": 335,
-   "coeffPts": 1.46
+   "coeffSets": 5,
+   "ptsPour": 564,
+   "ptsContre": 382,
+   "coeffPts": 1.476
   },
   {
    "rang": 2,
-   "equipe": "AV GARDE J D'ARC CAUDERAN",
-   "points": 13,
-   "joues": 6,
+   "equipe": "LONS VOLLEY-CLUB DU MOULIN",
+   "points": 15,
+   "joues": 8,
    "gagnes": 5,
-   "perdus": 1,
+   "perdus": 3,
+   "forfaits": 0,
+   "v30": 2,
+   "v31": 2,
+   "v32": 1,
+   "d23": 1,
+   "d13": 1,
+   "d03": 1,
+   "setsPour": 18,
+   "setsContre": 13,
+   "coeffSets": 1.385,
+   "ptsPour": 678,
+   "ptsContre": 619,
+   "coeffPts": 1.095
+  },
+  {
+   "rang": 3,
+   "equipe": "AV GARDE J D'ARC CAUDERAN",
+   "points": 14,
+   "joues": 7,
+   "gagnes": 5,
+   "perdus": 2,
    "forfaits": 0,
    "v30": 2,
    "v31": 1,
    "v32": 2,
-   "d23": 0,
+   "d23": 1,
    "d13": 1,
    "d03": 0,
-   "setsPour": 16,
-   "setsContre": 8,
-   "coeffSets": 2,
-   "ptsPour": 525,
-   "ptsContre": 495,
-   "coeffPts": 1.061
-  },
-  {
-   "rang": 3,
-   "equipe": "UNION SPORTIVE TALENCAISE",
-   "points": 12,
-   "joues": 6,
-   "gagnes": 4,
-   "perdus": 2,
-   "forfaits": 0,
-   "v30": 3,
-   "v31": 1,
-   "v32": 0,
-   "d23": 0,
-   "d13": 0,
-   "d03": 2,
-   "setsPour": 12,
-   "setsContre": 7,
-   "coeffSets": 1.714,
-   "ptsPour": 408,
-   "ptsContre": 405,
-   "coeffPts": 1.007
+   "setsPour": 18,
+   "setsContre": 11,
+   "coeffSets": 1.636,
+   "ptsPour": 617,
+   "ptsContre": 602,
+   "coeffPts": 1.025
   },
   {
    "rang": 4,
-   "equipe": "LONS VOLLEY-CLUB DU MOULIN",
-   "points": 12,
+   "equipe": "ANGLET OLYMPIQUE",
+   "points": 13,
+   "joues": 7,
+   "gagnes": 5,
+   "perdus": 2,
+   "forfaits": 0,
+   "v30": 1,
+   "v31": 2,
+   "v32": 2,
+   "d23": 0,
+   "d13": 1,
+   "d03": 1,
+   "setsPour": 16,
+   "setsContre": 12,
+   "coeffSets": 1.333,
+   "ptsPour": 623,
+   "ptsContre": 538,
+   "coeffPts": 1.158
+  },
+  {
+   "rang": 5,
+   "equipe": "UNION SPORTIVE TALENCAISE",
+   "points": 13,
    "joues": 7,
    "gagnes": 4,
    "perdus": 3,
    "forfaits": 0,
-   "v30": 1,
-   "v31": 2,
-   "v32": 1,
+   "v30": 3,
+   "v31": 1,
+   "v32": 0,
    "d23": 1,
-   "d13": 1,
-   "d03": 1,
-   "setsPour": 15,
-   "setsContre": 13,
-   "coeffSets": 1.154,
-   "ptsPour": 603,
-   "ptsContre": 557,
-   "coeffPts": 1.083
-  },
-  {
-   "rang": 5,
-   "equipe": "ANGLET OLYMPIQUE",
-   "points": 11,
-   "joues": 6,
-   "gagnes": 4,
-   "perdus": 2,
-   "forfaits": 0,
-   "v30": 1,
-   "v31": 2,
-   "v32": 1,
-   "d23": 0,
-   "d13": 1,
-   "d03": 1,
-   "setsPour": 13,
+   "d13": 0,
+   "d03": 2,
+   "setsPour": 14,
    "setsContre": 10,
-   "coeffSets": 1.3,
-   "ptsPour": 516,
-   "ptsContre": 446,
-   "coeffPts": 1.157
+   "coeffSets": 1.4,
+   "ptsPour": 499,
+   "ptsContre": 505,
+   "coeffPts": 0.988
   },
   {
    "rang": 6,
@@ -134,65 +134,65 @@
   {
    "rang": 7,
    "equipe": "ONDRES VOLLEY-BALL",
-   "points": 6,
-   "joues": 6,
-   "gagnes": 2,
+   "points": 8,
+   "joues": 7,
+   "gagnes": 3,
    "perdus": 4,
    "forfaits": 0,
    "v30": 2,
    "v31": 0,
-   "v32": 0,
+   "v32": 1,
    "d23": 0,
    "d13": 2,
    "d03": 2,
-   "setsPour": 8,
-   "setsContre": 12,
-   "coeffSets": 0.667,
-   "ptsPour": 393,
-   "ptsContre": 447,
-   "coeffPts": 0.879
+   "setsPour": 11,
+   "setsContre": 14,
+   "coeffSets": 0.786,
+   "ptsPour": 493,
+   "ptsContre": 538,
+   "coeffPts": 0.916
   },
   {
    "rang": 8,
    "equipe": "J.S.A. BORDEAUX",
    "points": 4,
-   "joues": 6,
+   "joues": 7,
    "gagnes": 1,
-   "perdus": 5,
+   "perdus": 6,
    "forfaits": 0,
    "v30": 1,
    "v31": 0,
    "v32": 0,
    "d23": 1,
    "d13": 0,
-   "d03": 4,
+   "d03": 5,
    "setsPour": 5,
-   "setsContre": 15,
-   "coeffSets": 0.333,
-   "ptsPour": 379,
-   "ptsContre": 463,
-   "coeffPts": 0.819
+   "setsContre": 18,
+   "coeffSets": 0.278,
+   "ptsPour": 426,
+   "ptsContre": 538,
+   "coeffPts": 0.792
   },
   {
    "rang": 9,
    "equipe": "SPORT ATHLETIQUE MERIGNACAIS",
    "points": 0,
-   "joues": 6,
+   "joues": 7,
    "gagnes": 0,
-   "perdus": 6,
+   "perdus": 7,
    "forfaits": 0,
    "v30": 0,
    "v31": 0,
    "v32": 0,
    "d23": 0,
    "d13": 0,
-   "d03": 6,
+   "d03": 7,
    "setsPour": 0,
-   "setsContre": 18,
+   "setsContre": 21,
    "coeffSets": 0,
-   "ptsPour": 293,
-   "ptsContre": 450,
-   "coeffPts": 0.651
+   "ptsPour": 355,
+   "ptsContre": 525,
+   "coeffPts": 0.676
   }
  ],
  "matchs": [
@@ -1047,13 +1047,34 @@
    "heure": "18:00",
    "domicile": "UNION SPORTIVE TALENCAISE",
    "exterieur": "ONDRES VOLLEY-BALL",
-   "statut": "a_venir",
-   "setsDom": null,
-   "setsExt": null,
-   "sets": [],
-   "ptsDom": null,
-   "ptsExt": null,
-   "infos": "BORIS DIAW"
+   "statut": "joue",
+   "setsDom": 2,
+   "setsExt": 3,
+   "sets": [
+    [
+     25,
+     22
+    ],
+    [
+     25,
+     13
+    ],
+    [
+     14,
+     25
+    ],
+    [
+     14,
+     25
+    ],
+    [
+     13,
+     15
+    ]
+   ],
+   "ptsDom": 91,
+   "ptsExt": 100,
+   "infos": "MOUSAVI FAR SEYED-ALI/ALI MOUSSA MOUSSA"
   },
   {
    "code": "RFC038",
@@ -1062,13 +1083,34 @@
    "heure": "17:00",
    "domicile": "ANGLET OLYMPIQUE",
    "exterieur": "AV GARDE J D'ARC CAUDERAN",
-   "statut": "a_venir",
-   "setsDom": null,
-   "setsExt": null,
-   "sets": [],
-   "ptsDom": null,
-   "ptsExt": null,
-   "infos": "HAÏTZ PEAN"
+   "statut": "joue",
+   "setsDom": 3,
+   "setsExt": 2,
+   "sets": [
+    [
+     25,
+     13
+    ],
+    [
+     21,
+     25
+    ],
+    [
+     25,
+     16
+    ],
+    [
+     21,
+     25
+    ],
+    [
+     15,
+     13
+    ]
+   ],
+   "ptsDom": 107,
+   "ptsExt": 92,
+   "infos": "LE COEUR NICOLAS/SANZ PATXY"
   },
   {
    "code": "RFC039",
@@ -1077,13 +1119,26 @@
    "heure": "20:30",
    "domicile": "MJC LES FLEURS DE PAU",
    "exterieur": "J.S.A. BORDEAUX",
-   "statut": "a_venir",
-   "setsDom": null,
-   "setsExt": null,
-   "sets": [],
-   "ptsDom": null,
-   "ptsExt": null,
-   "infos": "GYMNASE LEO LAGRANGE"
+   "statut": "joue",
+   "setsDom": 3,
+   "setsExt": 0,
+   "sets": [
+    [
+     25,
+     13
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     25,
+     19
+    ]
+   ],
+   "ptsDom": 75,
+   "ptsExt": 47,
+   "infos": "SAES MARIE/CAZENEUVE BENJAMIN"
   },
   {
    "code": "RFC040",
@@ -1092,13 +1147,26 @@
    "heure": "18:00",
    "domicile": "LONS VOLLEY-CLUB DU MOULIN",
    "exterieur": "SPORT ATHLETIQUE MERIGNACAIS",
-   "statut": "a_venir",
-   "setsDom": null,
-   "setsExt": null,
-   "sets": [],
-   "ptsDom": null,
-   "ptsExt": null,
-   "infos": "COMPLEXE AQUALONS"
+   "statut": "joue",
+   "setsDom": 3,
+   "setsExt": 0,
+   "sets": [
+    [
+     25,
+     20
+    ],
+    [
+     25,
+     22
+    ],
+    [
+     25,
+     20
+    ]
+   ],
+   "ptsDom": 75,
+   "ptsExt": 62,
+   "infos": "FLAMMANG EMMA/COLLAS STEPHANE"
   },
   {
    "code": "RFC042",
@@ -1701,5 +1769,5 @@
    "infos": "LALOUBERE"
   }
  ],
- "majLe": "2026-11-29T15:02:29.150Z"
+ "majLe": "2026-12-05T21:43:11.349Z"
 }

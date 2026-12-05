@@ -7,6 +7,48 @@
  "classement": [
   {
    "rang": 1,
+   "equipe": "ADOUR VOLLEY",
+   "points": 13,
+   "joues": 5,
+   "gagnes": 4,
+   "perdus": 1,
+   "forfaits": 0,
+   "v30": 4,
+   "v31": 0,
+   "v32": 0,
+   "d23": 1,
+   "d13": 0,
+   "d03": 0,
+   "setsPour": 14,
+   "setsContre": 3,
+   "coeffSets": 4.667,
+   "ptsPour": 403,
+   "ptsContre": 278,
+   "coeffPts": 1.45
+  },
+  {
+   "rang": 2,
+   "equipe": "JEANNE ET SERGE ACADEMIE VOLLEY-BALL",
+   "points": 12,
+   "joues": 4,
+   "gagnes": 4,
+   "perdus": 0,
+   "forfaits": 0,
+   "v30": 3,
+   "v31": 1,
+   "v32": 0,
+   "d23": 0,
+   "d13": 0,
+   "d03": 0,
+   "setsPour": 12,
+   "setsContre": 1,
+   "coeffSets": 12,
+   "ptsPour": 328,
+   "ptsContre": 215,
+   "coeffPts": 1.526
+  },
+  {
+   "rang": 3,
    "equipe": "US CARCEN-PONSON",
    "points": 11,
    "joues": 4,
@@ -27,130 +69,88 @@
    "coeffPts": 1.346
   },
   {
-   "rang": 2,
-   "equipe": "ADOUR VOLLEY",
-   "points": 10,
-   "joues": 4,
-   "gagnes": 3,
-   "perdus": 1,
-   "forfaits": 0,
-   "v30": 3,
-   "v31": 0,
-   "v32": 0,
-   "d23": 1,
-   "d13": 0,
-   "d03": 0,
-   "setsPour": 11,
-   "setsContre": 3,
-   "coeffSets": 3.667,
-   "ptsPour": 328,
-   "ptsContre": 236,
-   "coeffPts": 1.39
-  },
-  {
-   "rang": 3,
-   "equipe": "JEANNE ET SERGE ACADEMIE VOLLEY-BALL",
-   "points": 9,
-   "joues": 3,
-   "gagnes": 3,
-   "perdus": 0,
-   "forfaits": 0,
-   "v30": 2,
-   "v31": 1,
-   "v32": 0,
-   "d23": 0,
-   "d13": 0,
-   "d03": 0,
-   "setsPour": 9,
-   "setsContre": 1,
-   "coeffSets": 9,
-   "ptsPour": 253,
-   "ptsContre": 167,
-   "coeffPts": 1.515
-  },
-  {
    "rang": 4,
    "equipe": "ONDRES VOLLEY-BALL",
    "points": 9,
-   "joues": 4,
+   "joues": 5,
    "gagnes": 3,
-   "perdus": 1,
+   "perdus": 2,
    "forfaits": 0,
    "v30": 2,
    "v31": 1,
    "v32": 0,
    "d23": 0,
    "d13": 0,
-   "d03": 1,
+   "d03": 2,
    "setsPour": 9,
-   "setsContre": 4,
-   "coeffSets": 2.25,
-   "ptsPour": 285,
-   "ptsContre": 231,
-   "coeffPts": 1.234
+   "setsContre": 7,
+   "coeffSets": 1.286,
+   "ptsPour": 333,
+   "ptsContre": 306,
+   "coeffPts": 1.088
   },
   {
    "rang": 5,
+   "equipe": "US DAX 1",
+   "points": 5,
+   "joues": 5,
+   "gagnes": 2,
+   "perdus": 3,
+   "forfaits": 0,
+   "v30": 0,
+   "v31": 1,
+   "v32": 1,
+   "d23": 0,
+   "d13": 2,
+   "d03": 1,
+   "setsPour": 8,
+   "setsContre": 12,
+   "coeffSets": 0.667,
+   "ptsPour": 420,
+   "ptsContre": 435,
+   "coeffPts": 0.966
+  },
+  {
+   "rang": 6,
    "equipe": "UNION SPORTIVE HAGETMAU",
    "points": 4,
-   "joues": 4,
+   "joues": 5,
    "gagnes": 1,
-   "perdus": 3,
+   "perdus": 4,
    "forfaits": 0,
    "v30": 1,
    "v31": 0,
    "v32": 0,
    "d23": 1,
-   "d13": 1,
-   "d03": 1,
-   "setsPour": 6,
-   "setsContre": 9,
-   "coeffSets": 0.667,
-   "ptsPour": 298,
-   "ptsContre": 338,
-   "coeffPts": 0.882
-  },
-  {
-   "rang": 6,
-   "equipe": "US DAX 1",
-   "points": 2,
-   "joues": 4,
-   "gagnes": 1,
-   "perdus": 3,
-   "forfaits": 0,
-   "v30": 0,
-   "v31": 0,
-   "v32": 1,
-   "d23": 0,
    "d13": 2,
    "d03": 1,
-   "setsPour": 5,
-   "setsContre": 11,
-   "coeffSets": 0.455,
-   "ptsPour": 325,
-   "ptsContre": 360,
-   "coeffPts": 0.903
+   "setsPour": 7,
+   "setsContre": 12,
+   "coeffSets": 0.583,
+   "ptsPour": 373,
+   "ptsContre": 433,
+   "coeffPts": 0.861
   },
   {
    "rang": 7,
    "equipe": "VOLLEY CLUB D'ORTHE",
    "points": 2,
-   "joues": 4,
+   "joues": 5,
    "gagnes": 1,
-   "perdus": 3,
+   "perdus": 4,
    "forfaits": 0,
    "v30": 0,
    "v31": 0,
    "v32": 1,
    "d23": 0,
    "d13": 0,
-   "d03": 3,
+   "d03": 4,
    "setsPour": 3,
-   "setsContre": 11,
-   "coeffSets": 0.273,
-   "ptsPour": 233,
-   "ptsContre": 311,
-   "coeffPts": 0.749
+   "setsContre": 14,
+   "coeffSets": 0.214,
+   "ptsPour": 275,
+   "ptsContre": 386,
+   "coeffPts": 0.712
   },
   {
    "rang": 8,
@@ -653,13 +653,26 @@
    "heure": "17:00",
    "domicile": "VOLLEY CLUB D'ORTHE",
    "exterieur": "ADOUR VOLLEY",
-   "statut": "a_venir",
-   "setsDom": null,
-   "setsExt": null,
-   "sets": [],
-   "ptsDom": null,
-   "ptsExt": null,
-   "infos": "SALLE MAURICE DUFAU"
+   "statut": "joue",
+   "setsDom": 0,
+   "setsExt": 3,
+   "sets": [
+    [
+     13,
+     25
+    ],
+    [
+     16,
+     25
+    ],
+    [
+     13,
+     25
+    ]
+   ],
+   "ptsDom": 42,
+   "ptsExt": 75,
+   "infos": "CHASSEUR MAXIME"
   },
   {
    "code": "SFUA018",
@@ -668,13 +681,26 @@
    "heure": "17:00",
    "domicile": "ONDRES VOLLEY-BALL",
    "exterieur": "JEANNE ET SERGE ACADEMIE VOLLEY-BALL",
-   "statut": "a_venir",
-   "setsDom": null,
-   "setsExt": null,
-   "sets": [],
-   "ptsDom": null,
-   "ptsExt": null,
-   "infos": "SALLE LARRENDART"
+   "statut": "joue",
+   "setsDom": 0,
+   "setsExt": 3,
+   "sets": [
+    [
+     19,
+     25
+    ],
+    [
+     15,
+     25
+    ],
+    [
+     14,
+     25
+    ]
+   ],
+   "ptsDom": 48,
+   "ptsExt": 75,
+   "infos": "COUPE ANTHONY"
   },
   {
    "code": "SFUA019",
@@ -711,13 +737,30 @@
    "heure": "17:00",
    "domicile": "US DAX 1",
    "exterieur": "UNION SPORTIVE HAGETMAU",
-   "statut": "a_venir",
-   "setsDom": null,
-   "setsExt": null,
-   "sets": [],
-   "ptsDom": null,
-   "ptsExt": null,
-   "infos": "GYMNASE DE BORDA"
+   "statut": "joue",
+   "setsDom": 3,
+   "setsExt": 1,
+   "sets": [
+    [
+     25,
+     17
+    ],
+    [
+     25,
+     20
+    ],
+    [
+     20,
+     25
+    ],
+    [
+     25,
+     13
+    ]
+   ],
+   "ptsDom": 95,
+   "ptsExt": 75,
+   "infos": "LUBRANO DI SBARAGLIONE OLIVIER"
   },
   {
    "code": "SFUA021",
@@ -1260,5 +1303,5 @@
    "infos": "GYMNASE DE BORDA"
   }
  ],
- "majLe": "2026-11-28T22:46:50.280Z"
+ "majLe": "2026-12-05T21:43:12.177Z"
 }
