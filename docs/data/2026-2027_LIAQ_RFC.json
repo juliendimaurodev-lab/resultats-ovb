@@ -28,6 +28,27 @@
   },
   {
    "rang": 2,
+   "equipe": "UNION SPORTIVE TALENCAISE",
+   "points": 16,
+   "joues": 8,
+   "gagnes": 5,
+   "perdus": 3,
+   "forfaits": 0,
+   "v30": 4,
+   "v31": 1,
+   "v32": 0,
+   "d23": 1,
+   "d13": 0,
+   "d03": 2,
+   "setsPour": 17,
+   "setsContre": 10,
+   "coeffSets": 1.7,
+   "ptsPour": 574,
+   "ptsContre": 571,
+   "coeffPts": 1.005
+  },
+  {
+   "rang": 3,
    "equipe": "ANGLET OLYMPIQUE",
    "points": 15,
    "joues": 8,
@@ -48,7 +69,7 @@
    "coeffPts": 1.158
   },
   {
-   "rang": 3,
+   "rang": 4,
    "equipe": "LONS VOLLEY-CLUB DU MOULIN",
    "points": 15,
    "joues": 8,
@@ -69,46 +90,25 @@
    "coeffPts": 1.095
   },
   {
-   "rang": 4,
+   "rang": 5,
    "equipe": "AV GARDE J D'ARC CAUDERAN",
    "points": 14,
-   "joues": 7,
+   "joues": 8,
    "gagnes": 5,
-   "perdus": 2,
+   "perdus": 3,
    "forfaits": 0,
    "v30": 2,
    "v31": 1,
    "v32": 2,
    "d23": 1,
    "d13": 1,
-   "d03": 0,
+   "d03": 1,
    "setsPour": 18,
-   "setsContre": 11,
-   "coeffSets": 1.636,
-   "ptsPour": 617,
-   "ptsContre": 602,
-   "coeffPts": 1.025
-  },
-  {
-   "rang": 5,
-   "equipe": "UNION SPORTIVE TALENCAISE",
-   "points": 13,
-   "joues": 7,
-   "gagnes": 4,
-   "perdus": 3,
-   "forfaits": 0,
-   "v30": 3,
-   "v31": 1,
-   "v32": 0,
-   "d23": 1,
-   "d13": 0,
-   "d03": 2,
-   "setsPour": 14,
-   "setsContre": 10,
-   "coeffSets": 1.4,
-   "ptsPour": 499,
-   "ptsContre": 505,
-   "coeffPts": 0.988
+   "setsContre": 14,
+   "coeffSets": 1.286,
+   "ptsPour": 683,
+   "ptsContre": 677,
+   "coeffPts": 1.009
   },
   {
    "rang": 6,
@@ -1239,13 +1239,26 @@
    "heure": "14:00",
    "domicile": "AV GARDE J D'ARC CAUDERAN",
    "exterieur": "UNION SPORTIVE TALENCAISE",
-   "statut": "a_venir",
-   "setsDom": null,
-   "setsExt": null,
-   "sets": [],
-   "ptsDom": null,
-   "ptsExt": null,
-   "infos": "JULES FERRY"
+   "statut": "joue",
+   "setsDom": 0,
+   "setsExt": 3,
+   "sets": [
+    [
+     21,
+     25
+    ],
+    [
+     23,
+     25
+    ],
+    [
+     22,
+     25
+    ]
+   ],
+   "ptsDom": 66,
+   "ptsExt": 75,
+   "infos": "MATHEOU CORENTIN/BERGEROT LISA"
   },
   {
    "code": "RFC045",
@@ -1820,5 +1833,5 @@
    "infos": "LALOUBERE"
   }
  ],
- "majLe": "2026-12-19T19:49:06.490Z"
+ "majLe": "2026-12-20T15:32:54.641Z"
 }
